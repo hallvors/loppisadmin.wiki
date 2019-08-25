@@ -27,6 +27,7 @@ For hver jobb vises i utgangspunktet adresse, type bil, type lopper, estimert kv
 ## Viktige ting å være klar over:
 
 * Givere kan svare på meldinger som blir sendt via systemet. Svarene kommer til loppetelefonen. Meldingene som sendes til givere, vises derimot ikke på loppetelefonen. Det kan være lurt å unngå å sende mange forskjellige spørsmål gjennom systemet, for da blir det vanskelig å beholde oversikten over hva som blir svart på.
-Det lønner seg for hente-administrator å gå gjennom dagens jobber litt på forhånd. Det er bra om en del givere kan kontaktes for å få bekreftet at de er hjemme før henting begynner klokka 17. Det er lite effektiv bruk av biler og hentere om de må sitte og ringe folk som ikke er hjemme enda. Bruk gjerne statusen Klar til henting på jobber som er bekreftet klare.
+
+* Det lønner seg for hente-administrator å gå gjennom dagens jobber litt på forhånd. Det er bra om en del givere kan kontaktes for å få bekreftet at de er hjemme før henting begynner klokka 17. Det er lite effektiv bruk av biler og hentere om de må sitte og ringe folk som ikke er hjemme enda. Bruk gjerne statusen Klar til henting på jobber som er bekreftet klare.
 
 * Status som “Hentes”, “Hentet” oppdateres ikke automatisk av tekniske og praktiske årsaker. Administrator bør med jevne mellomrom klikke “Oppdater data” i tannhjul-menyen oppe til høyre for å ha oversikt over hvilke jobber som er akseptert av hentere:
