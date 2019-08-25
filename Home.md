@@ -1,0 +1,2 @@
+# Bruk av loppisadmin
+
