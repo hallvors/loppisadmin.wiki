@@ -9,7 +9,6 @@ Slik brukes loppisadmin-grensesnittet:
 1. I øverste rad i tabellen kan jobber filtreres bort. For eksempel: for å vise bare jobber som MÅ hentes tirsdag, klikk “On” og “To” for å de-aktivere dem, kryss så av for “Bare valgte dager”:
 ![Skjermbilde av filtering på hentedag](https://github.com/hallvors/loppisadmin/blob/master/docs/images/filter-days.png?raw=true)
 1. Visning av jobber som skal hentes med stor/liten bil kan skrus av og på ved å klikke biltype-bildene øverst - svart kant betyr aktiv:
-
 ![Type bil](https://github.com/hallvors/loppisadmin/blob/master/docs/images/filter-cartype.png?raw=true)
 1. Det er også andre filtermuligheter - både fritekstsøk og typer lopper.
 For hver jobb vises i utgangspunktet adresse, type bil, type lopper, estimert kvalitet, hentedager, status, og avmerkingsmulighet for å velge denne jobben.
