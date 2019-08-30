@@ -5,7 +5,7 @@ Den som administrerer henting må ha loppetelefonen og en PC med Internett-tilga
 Slik brukes loppisadmin-grensesnittet:
 1. For å få tilgang må administrator få tilsendt en hemmelig lenke fra Hallvord
 1. Første steg er å legge inn navn og nummer på kveldens hentere. Det gjøres med å klikke tannhjulet oppe til høyre og så “Hentere”: 
-![Hentere-meny](https://github.com/hallvors/loppisadmin/blob/master/docs/images/conf-hentere.png?raw=true)
+![Hentere-meny](https://github.com/hallvors/loppisadmin/blob/master/docs/images/conf-hentere.png?raw=true)<br>_Merk:_ data her lagres bare på administrators egen PC. En annen administrator må også legge inn nummer. Det er gjort slik fordi liste over de som skal hente antagelig vil variere en god del fra kveld til kveld.
 1. I øverste rad i tabellen kan jobber filtreres bort. For eksempel: for å vise bare jobber som MÅ hentes tirsdag, klikk “On” og “To” for å de-aktivere dem, kryss så av for “Bare valgte dager”:
 ![Skjermbilde av filtering på hentedag](https://github.com/hallvors/loppisadmin/blob/master/docs/images/filter-days.png?raw=true)
 1. Visning av jobber som skal hentes med stor/liten bil kan skrus av og på ved å klikke biltype-bildene øverst - svart kant betyr aktiv:
