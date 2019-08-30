@@ -1,6 +1,8 @@
 # For henteadministrator
 
-Den som administrerer henting må ha loppetelefonen og en PC med Internett-tilgang. Alle som skal hente må gi sine telefonnummer til hente-administrator.
+Den som administrerer henting må ha loppetelefonen og en PC (eller Mac) med Internett-tilgang. PCen må ha en nokså moderne nettleser (siste versjon av Firefox, Chrome, Safari e.l. - Internet Explorer 11 støttes dessverre ikke pr nå.). 
+
+Alle som skal hente må gi sine telefonnummer til hente-administrator.
 
 Slik brukes loppisadmin-grensesnittet:
 1. For å få tilgang må administrator få tilsendt en hemmelig lenke fra Hallvord
